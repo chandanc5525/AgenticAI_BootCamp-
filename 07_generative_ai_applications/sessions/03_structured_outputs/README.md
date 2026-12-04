@@ -1,22 +1,29 @@
 # Session 03 — Structured Outputs
 
-> Use this file as the session brief. Expand it during the lesson.
-
 ## Learning objectives
-- 
+- Define a Pydantic schema
+- Ask the LLM for JSON
+- Retry with error feedback
 
-## Concepts
-- 
+## Key concepts
+- `model_json_schema()` tells the LLM the shape
+- `model_validate_json()` checks types and rules
+- Feeding errors back fixes most bad outputs
 
 ## Guided implementation
-- `main.py`
+- `main.py` — read the docstring at the top first, then run it and read the output.
+
+```bash
+cd 07_generative_ai_applications/sessions/03_structured_outputs
+python main.py
+```
 
 ## Exercises
-1. 
-2. 
+1. Add a `salary_range` field
+2. Make `years_experience` optional
 
 ## Assignment
-- 
+- Extract invoice fields (vendor, date, total, items) from 3 invoice texts.
 
 ## Completion checklist
 - [ ] Concept understood

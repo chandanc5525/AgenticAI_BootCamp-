@@ -218,3 +218,20 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ---- Bootcamp: files created when running session scripts ----
+data/processed/*
+!data/processed/.gitkeep
+**/output/
+**/sandbox/
+*.db
+experiment_results.csv
+research_report.md
+audit_log.jsonl
+traces.jsonl
+long_term_memory.json
+vector_store.json
+model_checkpoint.pt
+16_capstone/sessions/01_problem_definition_and_requirements/PROJECT_CHARTER.md
+16_capstone/sessions/02_system_architecture_and_data/ARCHITECTURE.md
+16_capstone/sessions/05_final_demo_and_documentation/CAPSTONE_README.md

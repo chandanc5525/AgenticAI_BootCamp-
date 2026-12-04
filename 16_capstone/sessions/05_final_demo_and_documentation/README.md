@@ -1,22 +1,29 @@
-# Session 05 — Final Demo And Documentation
-
-> Use this file as the session brief. Expand it during the lesson.
+# Session 05 — Final Demo and Documentation
 
 ## Learning objectives
-- 
+- Run a scripted demo
+- Generate project documentation
+- Prepare demo day
 
-## Concepts
-- 
+## Key concepts
+- Show the happy path, a tool, an escalation and a blocked attack
+- README = how to run + architecture + results
+- Practise the demo with a timer
 
 ## Guided implementation
-- `main.py`
+- `main.py` — read the docstring at the top first, then run it and read the output.
+
+```bash
+cd 16_capstone/sessions/05_final_demo_and_documentation
+python main.py
+```
 
 ## Exercises
-1. 
-2. 
+1. Add a demo scenario
+2. Add a 'Limitations' section to the README
 
 ## Assignment
-- 
+- Present your capstone in 10 minutes using the checklist.
 
 ## Completion checklist
 - [ ] Concept understood

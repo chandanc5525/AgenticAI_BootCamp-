@@ -1,0 +1,37 @@
+# Example GitHub Actions pipeline.
+# To turn it on, copy this file to: .github/workflows/ci.yml
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install fastapi httpx pydantic pytest ruff
+
+      - name: Lint (style and common bugs)
+        run: ruff check 14_evaluation_and_security 15_production_engineering
+
+      - name: Run tests
+        run: pytest 14_evaluation_and_security/sessions/01_unit_and_integration_testing/main.py -v
+
+  # CD step (runs only on main after tests pass): build and push a Docker image
+  docker:
+    needs: test
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build image
+        run: docker build -t bootcamp-ai-api 15_production_engineering/sessions/03_docker_and_compose
